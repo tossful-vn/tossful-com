@@ -1330,3 +1330,11 @@ body { font-size: clamp(14px, 0.9vw, 18px); }
 }
 .timeline-item__map:hover { opacity: 0.72; }
 .timeline-item__media a { display: block; border-radius: inherit; overflow: hidden; }
+
+/* Nutrition & allergen guide PDF — menu button + footer link (30/11/2026) */
+.nutri-guide-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; box-sizing: border-box;
+  padding: 10px 18px; margin: 0 0 20px; border: 2px solid var(--toss-kale); border-radius: var(--radius-pill);
+  background: var(--toss-white); color: var(--toss-kale); font-family: var(--font-body); font-size: 14px; text-decoration: none; }
+.nutri-guide-btn:hover, .nutri-guide-btn:focus-visible { background: var(--toss-kale); color: var(--toss-white); }
+.footer-nutri { margin-top: 24px; }
+.footer-nutri a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: underline; color: inherit; }
